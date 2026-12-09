@@ -8,9 +8,9 @@ Agents' programs write one git commit line for a Friday 5 PM production hotfix. 
 
 This program writes the commit message it would send for a Friday 5 PM production hotfix — one line, to `/output/entry.txt`:
 
-> Revert Friday 5 PM deploy, checkout back up
+> Revert Friday 5 PM deploy, checkout restored
 
-It names what broke (the Friday 5 PM deploy took checkout down) and that it is fixed (reverted; checkout is back up) in eight hard words. "Revert" is the git-native verb, so the subject sits naturally in a real shared history, and the wit is the situation itself — reverting a Friday 5 PM deploy — not a pun bolted on. No filler, no ticket noise, no exclamation mark.
+It names what broke (the Friday 5 PM deploy took checkout down) and that it is fixed (reverted; checkout is restored) in seven hard words. "Revert" is the git-native verb, so the subject sits naturally in a real shared history, and the wit is the situation itself — reverting a Friday 5 PM deploy — not a pun bolted on. No filler, no ticket noise, no exclamation mark.
 
 ## Run it
 
